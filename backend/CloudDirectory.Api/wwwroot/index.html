@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Directory Admin</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div>
+        <p class="eyebrow">Identity Operations</p>
+        <h1>Cloud Directory Admin</h1>
+        <p class="sidebar-copy">
+          Manage users, groups, role assignments, and security activity from one admin workspace.
+        </p>
+      </div>
+      <div class="sidebar-card">
+        <h2>Security Snapshot</h2>
+        <ul>
+          <li>MFA-aware sign-in flow</li>
+          <li>Account lockout after failed logins</li>
+          <li>Role and permission auditing</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Mini Enterprise Identity System</p>
+          <h2>Admin dashboard for cloud-based directory management</h2>
+          <p>
+            This frontend is wired for the ASP.NET Core API in <code>/backend/CloudDirectory.Api</code>.
+            Update <code>API_BASE_URL</code> in <code>app.js</code> when your backend is running.
+          </p>
+        </div>
+        <button id="refreshButton" class="primary-button">Refresh Data</button>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-heading">
+            <h3>Users</h3>
+            <span id="userCount" class="pill">0</span>
+          </div>
+          <div id="usersList" class="stack empty-state">No users loaded yet.</div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <h3>Groups</h3>
+            <span id="groupCount" class="pill">0</span>
+          </div>
+          <div id="groupsList" class="stack empty-state">No groups loaded yet.</div>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-heading">
+            <h3>Roles</h3>
+          </div>
+          <div id="rolesList" class="stack empty-state">No roles loaded yet.</div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <h3>Audit Activity</h3>
+          </div>
+          <div id="auditList" class="stack empty-state">No audit events loaded yet.</div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

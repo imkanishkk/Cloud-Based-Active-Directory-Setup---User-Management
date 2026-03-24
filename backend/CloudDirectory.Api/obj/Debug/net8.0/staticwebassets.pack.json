@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Kanishk\\OneDrive\\Documents\\cloud based project\\backend\\CloudDirectory.Api\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Kanishk\\OneDrive\\Documents\\cloud based project\\backend\\CloudDirectory.Api\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Kanishk\\OneDrive\\Documents\\cloud based project\\backend\\CloudDirectory.Api\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CloudDirectory.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CloudDirectory.Api.props",
+      "PackagePath": "build\\CloudDirectory.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CloudDirectory.Api.props",
+      "PackagePath": "buildMultiTargeting\\CloudDirectory.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CloudDirectory.Api.props",
+      "PackagePath": "buildTransitive\\CloudDirectory.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
